@@ -1,0 +1,16 @@
+[
+  {"id": "d01", "titulo": "Fuertes lluvias provocan inundaciones en Tuxtla", "tokens": ["fuerte", "lluvia", "provocar", "inundacion", "colonia", "sur", "tuxtla", "gutierrez", "proteger", "vivienda"]},
+  {"id": "d02", "titulo": "Crisis hídrica golpea la región", "tokens": ["crisis", "hidrico", "golpear", "region", "escasez", "agua", "poblacion", "alerta", "racionamiento"]},
+  {"id": "d03", "titulo": "Cosecha de maíz se pierde por heladas", "tokens": ["cosecha", "maiz", "perder", "helada", "campesino", "perdida", "total", "campo", "norte"]},
+  {"id": "d04", "titulo": "Sequía afecta cultivos de maíz", "tokens": ["sequia", "afectar", "cultivo", "maiz", "frijol", "gravemente", "fronterizo", "agricultor", "temporal"]},
+  {"id": "d05", "titulo": "Aumenta la temperatura global en el último siglo", "tokens": ["aumentar", "temperatura", "global", "ultimo", "siglo", "cambio", "climatico", "cientifico", "medicion", "atmosfera"]},
+  {"id": "d06", "titulo": "Programa de reforestación en zonas áridas", "tokens": ["programa", "reforestacion", "zona", "arido", "arbol", "nativo", "comunidad", "ambiental", "suelo"]},
+  {"id": "d07", "titulo": "Contaminación del aire alcanza niveles críticos", "tokens": ["contaminacion", "aire", "alcanzar", "nivel", "critico", "ciudad", "industria", "emision", "particula"]},
+  {"id": "d08", "titulo": "Tormenta tropical causa estragos en la costa", "tokens": ["tormenta", "tropical", "causar", "estrago", "costa", "viento", "evacuacion", "refugio", "damnificado"]},
+  {"id": "d09", "titulo": "Descubren nueva especie de mariposa en el Amazonas", "tokens": ["descubrir", "nuevo", "especie", "mariposa", "amazonas", "biodiversidad", "bosque", "investigador", "tropical"]},
+  {"id": "d10", "titulo": "Avanza obra de infraestructura carretera", "tokens": ["avanzar", "obra", "infraestructura", "carretera", "vialidad", "puente", "asfalto", "transporte", "municipio"]},
+  {"id": "d11", "titulo": "Alertan por casos de dengue en la capital", "tokens": ["alertar", "caso", "dengue", "capital", "salud", "epidemia", "mosquito", "prevencion", "sintoma"]},
+  {"id": "d12", "titulo": "Feria celebra el café y el cacao", "tokens": ["feria", "celebrar", "cafe", "cacao", "productor", "artesanal", "organico", "exportacion", "sabor"]},
+  {"id": "d13", "titulo": "Restablecen servicio de agua potable", "tokens": ["restablecer", "servicio", "agua", "potable", "tuberia", "reparacion", "distribucion", "colonia", "mantenimiento"]},
+  {"id": "d14", "titulo": "Estudiantes ganan concurso de robótica", "tokens": ["estudiante", "ganar", "concurso", "robotica", "secundaria", "talento", "programacion", "innovacion"]}
+]
